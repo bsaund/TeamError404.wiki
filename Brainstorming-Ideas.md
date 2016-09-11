@@ -1,3 +1,3 @@
 #Brainstorm Ideas for the Challenge
-* idea 1
-* idea 2
+* Sit in corner, repeatedly score balls
+* Park in center during autonomous
