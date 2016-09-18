@@ -3,6 +3,12 @@
 * Park in center during autonomous
 * Use camera from phone
 
+#Ball Shooter Design
+* Use treads to make conveyor belt
+* Omniwheel
+* Controllable?
+* Like a baseball/tennis machine
+
 
 ## Autonomous
 * We need to understand it better
