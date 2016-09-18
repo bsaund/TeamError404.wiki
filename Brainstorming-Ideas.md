@@ -9,6 +9,7 @@
 * Do we need to use the images
 * What do we need: See if phone accelerometer and gyro are allowable
 * How many types of pictures are there? 2 or 4? - look up in rules
+* Park in center of vortex
 
 ## Gyroscopes, PID
 ### gyroscopes: -We should have a lesson on this
