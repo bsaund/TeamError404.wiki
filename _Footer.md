@@ -48,3 +48,8 @@ For our outreach, we have decided to do a workshop at the Green lake library in 
 
 We are also working on aligning our accelerator and our ball shooter so they can work together. 
 
+
+##10/30/16 Maddy's Entry
+
+From the build team standpoint, we have straightened out the conveyer belt and we are currently figuring out a way to attach the accelerator. Ben doesn't think that we will be able to use the accelerator, but Jacob is figuring out a way to attach it to the conveyer belt. An issue that may not be that big, but a small thing that I have noticed, is that the conveyer belt is very wobbly and whenever you bump the robot. I don't know if that will effect the way it drives, but we may have to find a way to strengthen the way it is held up. Right now, it is only connected by one connector. This was a very messy entry hahaha sorry :) 
+
