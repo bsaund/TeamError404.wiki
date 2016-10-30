@@ -20,4 +20,20 @@ Autonomous:
 
 
 
+##10/23/16
+
+Today we decided how we wanted to get the beacon in tele-op
+First, we walked the robot's path at a speed we thought the robot would go to see if it was possible for us to do two beacons or just one. We decided on just trying to get one beacon and parking in the center vortex. 
+1.Turn right 90 degrees
+2.Go forward until past line
+3.Turn left 90 degrees
+4.If you see white, turn right; else go forward
+5.Use camera to see which side is right color
+6.Line follow
+
+Maybe turn up after seeing line then use camera to see which side
+Steer toward color
+
+
+
 
