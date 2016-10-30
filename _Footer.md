@@ -35,7 +35,7 @@ Maybe turn up after seeing line then use camera to see which side
 Steer toward color
 
 
-##10/30/16
+##10/30/16 Emily's Entry
 
 Today we found out that our D.C. Motor controller might have an issue that was caused my the manufacturer so we decided to write an email to modern robotics and to check the connectivity on the computer. Also, we decided that we either need to get a new cable to connect the core power module and phone or collars. One of our coaches has access to a 3D printer, so if we can find plans for the collars online he can print them for us.
 
