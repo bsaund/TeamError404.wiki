@@ -38,3 +38,13 @@ Steer toward color
 ##10/30/16
 
 Today we found out that our D.C. Motor controller might have an issue that was caused my the manufacturer so we decided to write an email to modern robotics and to check the connectivity on the computer. Also, we decided that we either need to get a new cable to connect the core power module and phone or collars. One of our coaches has access to a 3D printer, so if we can find plans for the collars online he can print them for us.
+
+##10/30/16 Lillian's Entry
+
+
+Today we had an error that we have had often last year: cannot connect ALOO. It was working last week, and we have decided to solve this problem so we do not have to deal with it anytime in the future. We looked up the error, and we have found that this has been an issue for other teams as well. FIRST posted a report last year about this error, and it recommends that we send our part that connects to the phone to be replaced by Modern Robotics. We are also looking into printing a 3D collar for the robot.
+
+For our outreach, we have decided to do a workshop at the Green lake library in either January or/and February. We have just contacted a staff member at Northeast Public Library. 
+
+We are also working on aligning our accelerator and our ball shooter so they can work together. 
+
