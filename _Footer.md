@@ -53,3 +53,8 @@ We are also working on aligning our accelerator and our ball shooter so they can
 
 From the build team standpoint, we have straightened out the conveyer belt and we are currently figuring out a way to attach the accelerator. Ben doesn't think that we will be able to use the accelerator, but Jacob is figuring out a way to attach it to the conveyer belt. An issue that may not be that big, but a small thing that I have noticed, is that the conveyer belt is very wobbly and whenever you bump the robot. I don't know if that will effect the way it drives, but we may have to find a way to strengthen the way it is held up. Right now, it is only connected by one connector. This was a very messy entry hahaha sorry :) 
 
+##11/6/16 Lillian's Entry
+
+Today we tilted the ball shooter back so it was supported by the end of the robot instead of the more flimsy piece of metal that we had hooked on. This enabled us to put the accelerator on in it's place because it had the room it needed. The electrical team had some issues today, and we are still getting two errors. We are emailing Modern Robotics and other FIRST teams to find out what's wrong. It appears that the individual modules are working fine, and when we test them they come out as good. Hopefully we can figure these errors out before the first competition in a few weeks so we for sure have tele-op. We also need to start working out our autonomous. 
+
+In terms of outreach, we set up a workshop at the Northeast Library Branch and a couple members talked to the director of the program at the library yesterday. We are going to set up a robot game and give kids a presentation on how robots work and hopefully get them interested in FTC or FLL. 
