@@ -58,3 +58,15 @@ From the build team standpoint, we have straightened out the conveyer belt and w
 Today we tilted the ball shooter back so it was supported by the end of the robot instead of the more flimsy piece of metal that we had hooked on. This enabled us to put the accelerator on in it's place because it had the room it needed. The electrical team had some issues today, and we are still getting two errors. We are emailing Modern Robotics and other FIRST teams to find out what's wrong. It appears that the individual modules are working fine, and when we test them they come out as good. Hopefully we can figure these errors out before the first competition in a few weeks so we for sure have tele-op. We also need to start working out our autonomous. 
 
 In terms of outreach, we set up a workshop at the Northeast Library Branch and a couple members talked to the director of the program at the library yesterday. We are going to set up a robot game and give kids a presentation on how robots work and hopefully get them interested in FTC or FLL. 
+
+##12/1/16: Programming Team Entry
+Dear Build Team, tomorrow you need to:
+
+1. You will need to find us a place on the robot where we can mount the gyroscope vertically, (the white side needs to be facing towards the sky in order for it to work). So, please find a stable place to this to live.
+2. Lets make it so all four wheels can touch the ground so we can move!
+3. Tomorrow, think about replacing the current shield with a wooden one (lets not use plexiglass, last year we had issues with it)
+4. Lets remove the old shield, and make the bot safe, no sharp things. (Julian cut himself last night)
+
+For Programming Team:
+
+1. Use gyro to make precise terms
