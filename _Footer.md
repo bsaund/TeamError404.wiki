@@ -59,6 +59,9 @@ Today we tilted the ball shooter back so it was supported by the end of the robo
 
 In terms of outreach, we set up a workshop at the Northeast Library Branch and a couple members talked to the director of the program at the library yesterday. We are going to set up a robot game and give kids a presentation on how robots work and hopefully get them interested in FTC or FLL. 
 
+##11/20/16: All About our Outreach!
+Today we had our outreach at the Northeast public library branch. It was very successful, and we had an awesome turnout of about 12 kids! We had them build lego robots which they later either programmed or controlled by bluetooth on a course. It was a blast, and we had a couple parents talking about starting their own FLL team! 
+
 ##12/1/16: Programming Team Entry
 Dear Build Team, tomorrow you need to:
 
