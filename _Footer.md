@@ -72,8 +72,8 @@ Dear Build Team, tomorrow you need to:
 
 For Programming Team:
 
-1. Use gyro to make precise terms
+1. Use gyro to make precise turns
 
 ##12/4/16: Julian's Entry
 
-Today we go the gyro working in our autonomous
+Today we attempted to get the gyro working in our autonomous, failed. stay tuned for more
