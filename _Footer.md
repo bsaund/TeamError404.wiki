@@ -74,6 +74,6 @@ For Programming Team:
 
 1. Use gyro to make precise terms
 
-##12/4/16: Lillian's Entry
+##12/4/16: Julian's Entry
 
 Today we go the gyro working in our autonomous
