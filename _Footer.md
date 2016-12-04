@@ -73,3 +73,7 @@ Dear Build Team, tomorrow you need to:
 For Programming Team:
 
 1. Use gyro to make precise terms
+
+##12/4/16: Lillian's Entry
+
+Today we go the gyro working in our autonomous
