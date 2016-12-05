@@ -82,3 +82,10 @@ Today we attempted to get the gyro working in our autonomous, failed. stay tuned
 
 Build Team (Maddy)
 Today the build team worked on the arm. We added foam to the arm and added another segments to the arm to get the arm to press the button exactly. We made the arm smaller so it wouldn't hit the wheel that's supposed to launch the ball. We also added cardboard around the wires to protect them, since last time we didn't pass hardware inspection because of that. Julian, one of our programmer cut his thumb on our plastic shield, so we switched to cardboard. We just need to make a door so we can access the on and off switch. oooooo, I just found out that the beacon button is 12.75 inches high, so that will mean that the arm will have to reach at that angle. Ben added the wheel to the gear system and so now the ball will go forward. We also added duck tape where the conveyer belt is to create a channel for the ball to go down the track more FLUIDLY. We added weights to the back of the robot for the drive wheel, so they have more traction. Jacob was not here today, but will hopefully come this week when the gear box gets here to replace our incredibly complex, but genius gear system that always slips while it runs and because of the movement of the robot. The build/drive team are going to come on Thursday and Friday and the programming team is coming on Wednesday, Thursday and Friday. Cool, alrighty then, I'm done.
+
+For Next Meeting:
+-work on auto test
+-make sure fits 18 by 18
+- reconfigure shield 
+- cut plexiglass on phone
+- rework gear system when gears arrive
