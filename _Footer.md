@@ -63,7 +63,7 @@ In terms of outreach, we set up a workshop at the Northeast Library Branch and a
 Today we had our outreach at the Northeast public library branch. It was very successful, and we had an awesome turnout of about 12 kids! We had them build lego robots which they later either programmed or controlled by bluetooth on a course. It was a blast, and we had a couple parents talking about starting their own FLL team! 
 
 ##12/1/16: Programming Team Entry
-We started the autonomous program, it currently does nothing useful, it just repeatedly goes forward and backward. We also started setting up the gyro. also found out that the ghettobot's current Armour is dangerous. We ordered some geared motors to replace the current gear system.
+We started the autonomous program, it currently does nothing useful, it just repeatedly goes forward and backward. We also started setting up the gyro. also found out that the ghettobot's current Armour is dangerous. We ordered some geared motors (neverest 60 and neverest 3.7) to replace the current gear system.
 
 Dear Build Team, tomorrow you need to:
 
