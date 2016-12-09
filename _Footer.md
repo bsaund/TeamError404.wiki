@@ -89,3 +89,11 @@ For Next Meeting:
 - reconfigure shield 
 - cut plexiglass on phone
 - rework gear system when gears arrive
+
+##12/7/16 Emily's Entry
+
+Today Julian and I met with Brad. On Skype, he went over our code for tele-op with me to make sure I understood. After that, we made a goal to get the robot to move 90 degrees using the gyro. Lillian and Brad had already gotten the gyro to register its facing, so all we had to do was create a while loop and paste some code in from our tele-op. Luckily, it worked on our first try and the robot turned 90 degrees to the right.
+
+##12/8/16 Emily's Entry
+
+Today everyone was here but Ben. 
