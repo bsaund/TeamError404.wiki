@@ -96,4 +96,10 @@ Today Julian and I met with Brad. On Skype, he went over our code for tele-op wi
 
 ##12/8/16 Emily's Entry
 
-Today everyone was here but Ben. 
+Today everyone was here but Ben. First, the whole team talked to Brad and came up with a to do list. While Lillian, Julian, and I updated GitHub the build team talked to Brad about the new motors that came that were recommended to us by the Bearded Pineapples. After the build team went downstairs to work, Lillian, Julian, and I wrote code for making the robot turn n degrees in autonomous. After writing it, we found 3 problems. Here are our solutions to those:
+1. The robot would not turn left, only right. 
+* Solution: add a new while loop (original said if current angle is less than desired angle, turn right) to say if current angle is more than desired angle, turn left.
+2. The robot would keep going forward and never stop.
+* Solution: put a current angle check/update in the while loop.
+3. The function would only work once, because if you told it to move 45 degrees twice, it wouldn't turn the second time because it would already be at 45 degrees.
+* Solution: we changed the variable angleZ (the facing of the robot) to current angle, so that you would write it as turn to 45 degrees then later turn to 90 degrees instead of turn 45 degrees then again turn 45 degrees.
