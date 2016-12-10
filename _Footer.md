@@ -103,3 +103,7 @@ Today everyone was here but Ben. First, the whole team talked to Brad and came u
 * Solution: put a current angle check/update in the while loop.
 * Problem: The function would only work once, because if you told it to move 45 degrees twice, it wouldn't turn the second time because it would already be at 45 degrees.
 * Solution: we changed the variable angleZ (the facing of the robot) to current angle, so that you would write it as turn to 45 degrees then later turn to 90 degrees instead of turn 45 degrees then again turn 45 degrees.
+
+##12/9/16 Emily and Julian's Entry
+
+Today we finished the go forward function and added lots of comments in the code to make it clear to ourselves and Lillian. Also, during that time Brad was talking to the build team, so we just figured it out on our own! For tomorrow, we still have to put together an autonomous program from the go forward and turn n function. Our goal is to make the robot push the ball off the center vortex and park there tomorrow during the autonomous period.
