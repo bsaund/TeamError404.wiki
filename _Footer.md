@@ -106,4 +106,4 @@ Today everyone was here but Ben. First, the whole team talked to Brad and came u
 
 ##12/9/16 Emily and Julian's Entry
 
-Today we finished the go forward function and added lots of comments in the code to make it clear to ourselves and Lillian. Also, during that time Brad was talking to the build team, so we just figured it out on our own! For tomorrow, we still have to put together an autonomous program from the go forward and turn n function. Our goal is to make the robot push the ball off the center vortex and park there tomorrow during the autonomous period.
+Today we finished the go forward function and added lots of comments in the code to make it clear to ourselves and Lillian. Also, during that time Brad was talking to the build team, so we just figured it out on our own! We also put together the program to make the robot go forward, turn right, and then go forward. Our goal is to make the robot push the ball off the center vortex and park there tomorrow during the autonomous period.
