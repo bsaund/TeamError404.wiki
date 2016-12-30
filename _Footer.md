@@ -107,3 +107,9 @@ Today everyone was here but Ben. First, the whole team talked to Brad and came u
 ##12/9/16 Emily and Julian's Entry
 
 Today we finished the go forward function and added lots of comments in the code to make it clear to ourselves and Lillian. Also, during that time Brad was talking to the build team, so we just figured it out on our own! We also put together the program to make the robot go forward, turn right, and then go forward. Our goal is to make the robot push the ball off the center vortex and park there tomorrow during the autonomous period.
+
+##12/28/16 <Insert Title Here> Julian
+
+Are you actually reading this? please circle one: yes/no
+Anyway today we took apart the shooter mechanism we had built. We began building a new design where the picking up wheel shoots the ball directly into the vertical launching wheels. The capture and holding of the ball will be facilitated by a servo moved turnstile mechanism.
+if you choose to keep reading turn to next entry                                    if not close this engineering notebook
