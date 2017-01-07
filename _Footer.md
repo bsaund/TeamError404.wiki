@@ -114,6 +114,5 @@ Are you actually reading this? please circle one: yes/no
 Anyway today we took apart the shooter mechanism we had built. We began building a new design where the picking up wheel shoots the ball directly into the vertical launching wheels. The capture and holding of the ball will be facilitated by a servo moved turnstile mechanism.
 if you choose to keep reading turn to next entry                                    if not close this engineering notebook
 
-##
-Jacob update
+## 12/31/16 Jacob update
 The shooter is attached and can consistently shoot where we want it. The Beacon pusher and the ball feeder inner are attached. The shooter is a lot better because someone attached a price of tube above the wheels
